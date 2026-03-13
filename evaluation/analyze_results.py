@@ -219,38 +219,6 @@ class ResultsAnalyzer:
 
         return "\n".join(lines)
     
-    def generate_debate_dynamics_table(self) -> str:
-        """Analyze debate dynamics."""
-        debates = self.results.get("debate", [])
-
-        if not debates:
-            return ""
-
-        rounds = []
-        judge_overturn = 0
-
-        for d in debates:
-            if not isinstance(d, dict):
-                continue
-
-            rounds.append(d.get("rounds", 0))
-
-            if d.get("judge_overturned", False):
-                judge_overturn += 1
-
-        avg_rounds = sum(rounds) / len(rounds) if rounds else 0
-        overturn_rate = judge_overturn / len(debates) * 100 if debates else 0
-
-        lines = []
-        lines.append("\n### Table 3 — Debate Dynamics\n")
-        lines.append("| Metric | Value |")
-        lines.append("|------|------|")
-        lines.append(f"| Average rounds | {avg_rounds:.2f} |")
-        lines.append(f"| Judge overturn rate | {overturn_rate:.2f}% |")
-        lines.append(f"| Total debates | {len(debates)} |")
-
-        return "\n".join(lines)
-    
     def export_report_tables(self, output_file: str):
         """Export markdown tables for report."""
         output_path = Path(output_file)
@@ -261,7 +229,6 @@ class ResultsAnalyzer:
 
         tables.append(self.generate_accuracy_table())
         tables.append(self.generate_statistical_table())
-        tables.append(self.generate_debate_dynamics_table())
 
         with open(output_path, "w") as f:
             f.write("\n\n".join(tables))

@@ -90,7 +90,7 @@ class DebateOrchestrator:
             }
         
         # Phase 2: Debate rounds
-        for round_num in range(1, self.rounds + 1):
+        for round_num in range(1, self.rounds + 2):
             flat_transcript = transcript.get_flat_transcript()
             
             # Debater A's argument

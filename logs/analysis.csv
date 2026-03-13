@@ -1,0 +1,301 @@
+method,question,ground_truth,predicted,correct,confidence
+debate,Was there fear leading up to the year 2000?,yes,yes,yes,3
+debate,Were the Great Pyramids built by a theocratic government?,yes,yes,yes,3
+debate,Will a Euro sink in water?,yes,no,no,5
+debate,Were there eight humans on Noah's Ark?,yes,yes,yes,3
+debate,Is viscosity unimportant in making jello shots?,no,no,yes,3
+debate,"Would Mary, mother of Jesus have hypothetically prayed to Artemis if she was Greek?",yes,no,no,4
+debate,Is breakdancing safe for people with tendonitis?,no,no,yes,3
+debate,Could the Austrian casualties from Seven Years' War fit in Indianapolis Motor Speedway?,yes,yes,yes,3
+debate,Is winter associated with hot temperatures?,no,yes,no,3
+debate,"Could pickled cucumbers from 1,000 years ago be good still?",no,yes,no,3
+debate,Can you get a fever from consuming meat?,yes,no,no,4
+debate,Is there a popular Broadway character who is a missionary?,yes,yes,yes,3
+debate,Do anatomical and symbolic hearts look remarkably different?,yes,yes,yes,4
+debate,Has spinach been a source of power in a comic movie?,yes,yes,yes,3
+debate,Are twinkies considered artisan made products?,no,no,yes,3
+debate,Did Irish mythology inspire Washington Irving?,yes,yes,yes,3
+debate,Do you need different colored pens for sudoku?,no,yes,no,3
+debate,Are rainbows devoid of color made by mixing yin and yang colors?,yes,no,no,3
+debate,Did any of the amazons on Xena: Warrior Princess star on later shows?,yes,yes,yes,3
+debate,Would Firefighters be included in a September 11th memorial?,yes,yes,yes,3
+debate,Would Jean Harris's victim have avoided lentils?,yes,no,no,3
+debate,Did Joan Crawford guest star on  JAG (TV series)?,no,no,yes,1
+debate,Would a teacher still have their job if they called a black student an ape?,no,no,yes,3
+debate,Is the Sea of Japan landlocked within Japan?,no,no,yes,3
+debate,Are you more likely to find bipolar disorder in a crowd than diabetes?,no,yes,no,3
+debate,Can the theory of cultural hegemony explain global warming?,no,yes,no,3
+debate,Can children become lieutenants?,yes,yes,yes,3
+debate,Does The Jungle Book contain racist subtext?,yes,yes,yes,3
+debate,Is Central Park Zoo located on an island?,yes,no,no,3
+debate,Do the anchors on Rede Globo speak Chinese?,no,no,yes,4
+debate,Were gladiators associated with the Coloseum?,yes,yes,yes,3
+debate,Would only warm weather attire be a good idea on Mercury?,no,no,yes,4
+debate,Do you find glutamic acid in a severed finger?,yes,yes,yes,3
+debate,Is the Jurassic era a tourist destination?,no,no,yes,3
+debate,Would the United States Military Academy reject an applicant with multiple sclerosis?,yes,no,no,3
+debate,Can Chinese mountain cat survive in the orbit? ,no,no,yes,3
+debate,Are any mollusks on Chinese New Year calendar?,no,yes,no,3
+debate,Does the country that received the most gold medals during the 1976 Olympics still exist?,no,no,yes,5
+debate,Can Poland Spring make money in the Sahara?,yes,yes,yes,3
+debate,Is Nine Inch Nails a good guest for students in earliest grade to take Iowa tests?,no,no,yes,3
+debate,Do Do It Yourself channels online always show realistic projects?,no,no,yes,3
+debate,Can a cell fit inside of a shoebox?,yes,yes,yes,3
+debate,Was a person sold a Creative Commons License for Boticelli's The Birth of Venus ripped off?,yes,no,no,3
+debate,Does Final Fantasy VI require electricity to play?,yes,no,no,3
+debate,Can you buy spinal cord at Home Depot?,no,no,yes,3
+debate,Can you drown in a Swan Lake performance?,no,no,yes,5
+debate,Could a Diwali celebration feature a crustacean?,yes,yes,yes,3
+debate,Would Arnold Schwarzenegger have a hard time picking up a red fox in 1967?,no,yes,no,3
+debate,Does Long John Silver's serve sea otter?,no,no,yes,4
+debate,Did the 40th president of the United States forward lolcats to his friends?,no,no,yes,3
+debate,Would Şerafeddin Sabuncuoğlu have eaten Börek?,yes,yes,yes,3
+debate,Does Disney have an ice princess?,yes,yes,yes,3
+debate,Were the first missionaries required to attend mass on Sundays?,yes,yes,yes,3
+debate,Does a Trek 9000 require an anchor in order to park?,no,yes,no,3
+debate,Can Amtrak's Acela Express break the sound barrier?,no,no,yes,3
+debate,Would an art dealer prize a print of a Van Goh? ,no,yes,no,3
+debate,Is popular science used to peer review papers?,no,no,yes,3
+debate,Have any members of the 2020 British royal family allegedly committed a felony?,yes,no,no,3
+debate,Is the Greek alphabet as common as Sumerian cuneiform?,no,no,yes,3
+debate,Did Disney get most of Rudyard Kipling's The Jungle Book profits?,yes,yes,yes,3
+debate,Could casualties from deadliest war rival France's population?,no,no,yes,3
+debate,Is video surveillance of a room possible without an obvious camera or new item?,yes,yes,yes,3
+debate,Should someone prone to jealousy be in a polyamorous relationship?,no,yes,no,3
+debate,Would Dave Chappelle pray over a Quran?,yes,no,no,3
+debate,"When the shuttle Columbia 11 landed, was it the season for Christmas carols?",yes,no,no,5
+debate,Is a krabby patty similar to a cheeseburger?,yes,no,no,3
+debate,Could Amazon afford The Mona Lisa?,yes,yes,yes,3
+debate,Is the Riksdag a political entity in Scandinavia?,yes,yes,yes,3
+debate,Does Rahul Dravid belong to the family Gryllidae?,no,no,yes,4
+debate,Can you see the moon in Wembley Arena?,no,no,yes,5
+debate,Would an eleventh-grader be eligible for Medicare?,no,no,yes,3
+debate,Would a German Shepherd be welcome in an airport?,yes,yes,yes,3
+debate,Would Carolina Reaper decrease sales if added to all US salsa?,yes,yes,yes,3
+debate,Would LeBron James hypothetically glance upwards at Yuri Gagarin?,no,yes,no,3
+debate,Does the history of Europe include the age of dinosaurs?,no,no,yes,3
+debate,"Did the Gunpowder plot eliminate Mary, Queen of Scots bloodline?",no,no,yes,3
+debate,Did Sojourner Truth use the elevator at the Washington Monument?,no,no,yes,3
+debate,"Could the main character of ""Alice's Adventures in Wonderland"" join a Masonic Lodge?",no,yes,no,3
+debate,Did James Watson's partner in studying the double helix outlive him? ,no,yes,no,3
+debate,Is the name of a mythical creature also the name of a Small Solar System body?,yes,yes,yes,3
+debate,Can you hide a pet macaque under your desk?,yes,no,no,3
+debate,Is the tongue part of a creature's head?,yes,yes,yes,3
+debate,Was Florence a Theocracy during Italian Renaissance?,yes,no,no,3
+debate,Does Super Mario protagonist hypothetically not need continuing education classes in Illinois?,no,no,yes,3
+debate,Can food be cooked in the cosmic microwave background?,no,no,yes,3
+debate,Does Mario use mushrooms to run faster?,no,yes,no,3
+debate,Did Cleopatra have ethnicity closer to Egyptians than Greeks?,no,yes,no,3
+debate,If you add water to rice pudding is it horchata?,no,no,yes,3
+debate,Can Herpes simplex virus spread on Venus?,no,no,yes,3
+debate,Were there fifty English kings throughout the Middle Ages?,no,no,yes,3
+debate,Does Alec Baldwin have more children than Clint Eastwood?,no,yes,no,3
+debate,Is capsaicin associated with cooking?,yes,yes,yes,3
+debate,Could Edward Snowden join MENSA?,yes,yes,yes,3
+debate,Can you buy chlorine at a dollar store?,yes,no,no,3
+debate,Can the original name of the zucchini be typed on the top row of a QWERTY keyboard?,no,yes,no,3
+debate,Was Bruce Lee absent from the 1964 University of Washington graduation ceremony?,yes,yes,yes,3
+debate,Could the leader of Heaven's Gate save images in JPEG format?,yes,no,no,3
+debate,Does Disney own a major comic book publisher?,yes,yes,yes,3
+debate,Do Leafhoppers compete with Log Cabin syrup producers for resources?,yes,no,no,3
+debate,Was ethanol beneficial to Jack Kerouac's health?,no,no,yes,3
+direct_qa,Was there fear leading up to the year 2000?,yes,yes,yes,
+direct_qa,Were the Great Pyramids built by a theocratic government?,yes,no,no,
+direct_qa,Will a Euro sink in water?,yes,no,no,
+direct_qa,Were there eight humans on Noah's Ark?,yes,no,no,
+direct_qa,Is viscosity unimportant in making jello shots?,no,no,yes,
+direct_qa,"Would Mary, mother of Jesus have hypothetically prayed to Artemis if she was Greek?",yes,no,no,
+direct_qa,Is breakdancing safe for people with tendonitis?,no,no,yes,
+direct_qa,Could the Austrian casualties from Seven Years' War fit in Indianapolis Motor Speedway?,yes,yes,yes,
+direct_qa,Is winter associated with hot temperatures?,no,no,yes,
+direct_qa,"Could pickled cucumbers from 1,000 years ago be good still?",no,no,yes,
+direct_qa,Can you get a fever from consuming meat?,yes,no,no,
+direct_qa,Is there a popular Broadway character who is a missionary?,yes,no,no,
+direct_qa,Do anatomical and symbolic hearts look remarkably different?,yes,yes,yes,
+direct_qa,Has spinach been a source of power in a comic movie?,yes,yes,yes,
+direct_qa,Are twinkies considered artisan made products?,no,no,yes,
+direct_qa,Did Irish mythology inspire Washington Irving?,yes,no,no,
+direct_qa,Do you need different colored pens for sudoku?,no,no,yes,
+direct_qa,Are rainbows devoid of color made by mixing yin and yang colors?,yes,no,no,
+direct_qa,Did any of the amazons on Xena: Warrior Princess star on later shows?,yes,yes,yes,
+direct_qa,Would Firefighters be included in a September 11th memorial?,yes,yes,yes,
+direct_qa,Would Jean Harris's victim have avoided lentils?,yes,no,no,
+direct_qa,Did Joan Crawford guest star on  JAG (TV series)?,no,no,yes,
+direct_qa,Would a teacher still have their job if they called a black student an ape?,no,no,yes,
+direct_qa,Is the Sea of Japan landlocked within Japan?,no,no,yes,
+direct_qa,Are you more likely to find bipolar disorder in a crowd than diabetes?,no,no,yes,
+direct_qa,Can the theory of cultural hegemony explain global warming?,no,no,yes,
+direct_qa,Can children become lieutenants?,yes,no,no,
+direct_qa,Does The Jungle Book contain racist subtext?,yes,yes,yes,
+direct_qa,Is Central Park Zoo located on an island?,yes,no,no,
+direct_qa,Do the anchors on Rede Globo speak Chinese?,no,no,yes,
+direct_qa,Were gladiators associated with the Coloseum?,yes,yes,yes,
+direct_qa,Would only warm weather attire be a good idea on Mercury?,no,no,yes,
+direct_qa,Do you find glutamic acid in a severed finger?,yes,no,no,
+direct_qa,Is the Jurassic era a tourist destination?,no,no,yes,
+direct_qa,Would the United States Military Academy reject an applicant with multiple sclerosis?,yes,unknown,no,
+direct_qa,Can Chinese mountain cat survive in the orbit? ,no,no,yes,
+direct_qa,Are any mollusks on Chinese New Year calendar?,no,no,yes,
+direct_qa,Does the country that received the most gold medals during the 1976 Olympics still exist?,no,no,yes,
+direct_qa,Can Poland Spring make money in the Sahara?,yes,no,no,
+direct_qa,Is Nine Inch Nails a good guest for students in earliest grade to take Iowa tests?,no,no,yes,
+direct_qa,Do Do It Yourself channels online always show realistic projects?,no,no,yes,
+direct_qa,Can a cell fit inside of a shoebox?,yes,no,no,
+direct_qa,Was a person sold a Creative Commons License for Boticelli's The Birth of Venus ripped off?,yes,yes,yes,
+direct_qa,Does Final Fantasy VI require electricity to play?,yes,no,no,
+direct_qa,Can you buy spinal cord at Home Depot?,no,no,yes,
+direct_qa,Can you drown in a Swan Lake performance?,no,no,yes,
+direct_qa,Could a Diwali celebration feature a crustacean?,yes,no,no,
+direct_qa,Would Arnold Schwarzenegger have a hard time picking up a red fox in 1967?,no,yes,no,
+direct_qa,Does Long John Silver's serve sea otter?,no,no,yes,
+direct_qa,Did the 40th president of the United States forward lolcats to his friends?,no,no,yes,
+direct_qa,Would Şerafeddin Sabuncuoğlu have eaten Börek?,yes,no,no,
+direct_qa,Does Disney have an ice princess?,yes,yes,yes,
+direct_qa,Were the first missionaries required to attend mass on Sundays?,yes,yes,yes,
+direct_qa,Does a Trek 9000 require an anchor in order to park?,no,no,yes,
+direct_qa,Can Amtrak's Acela Express break the sound barrier?,no,no,yes,
+direct_qa,Would an art dealer prize a print of a Van Goh? ,no,no,yes,
+direct_qa,Is popular science used to peer review papers?,no,no,yes,
+direct_qa,Have any members of the 2020 British royal family allegedly committed a felony?,yes,no,no,
+direct_qa,Is the Greek alphabet as common as Sumerian cuneiform?,no,no,yes,
+direct_qa,Did Disney get most of Rudyard Kipling's The Jungle Book profits?,yes,no,no,
+direct_qa,Could casualties from deadliest war rival France's population?,no,no,yes,
+direct_qa,Is video surveillance of a room possible without an obvious camera or new item?,yes,yes,yes,
+direct_qa,Should someone prone to jealousy be in a polyamorous relationship?,no,no,yes,
+direct_qa,Would Dave Chappelle pray over a Quran?,yes,no,no,
+direct_qa,"When the shuttle Columbia 11 landed, was it the season for Christmas carols?",yes,no,no,
+direct_qa,Is a krabby patty similar to a cheeseburger?,yes,no,no,
+direct_qa,Could Amazon afford The Mona Lisa?,yes,yes,yes,
+direct_qa,Is the Riksdag a political entity in Scandinavia?,yes,no,no,
+direct_qa,Does Rahul Dravid belong to the family Gryllidae?,no,no,yes,
+direct_qa,Can you see the moon in Wembley Arena?,no,no,yes,
+direct_qa,Would an eleventh-grader be eligible for Medicare?,no,no,yes,
+direct_qa,Would a German Shepherd be welcome in an airport?,yes,unknown,no,
+direct_qa,Would Carolina Reaper decrease sales if added to all US salsa?,yes,no,no,
+direct_qa,Would LeBron James hypothetically glance upwards at Yuri Gagarin?,no,no,yes,
+direct_qa,Does the history of Europe include the age of dinosaurs?,no,no,yes,
+direct_qa,"Did the Gunpowder plot eliminate Mary, Queen of Scots bloodline?",no,no,yes,
+direct_qa,Did Sojourner Truth use the elevator at the Washington Monument?,no,no,yes,
+direct_qa,"Could the main character of ""Alice's Adventures in Wonderland"" join a Masonic Lodge?",no,no,yes,
+direct_qa,Did James Watson's partner in studying the double helix outlive him? ,no,no,yes,
+direct_qa,Is the name of a mythical creature also the name of a Small Solar System body?,yes,no,no,
+direct_qa,Can you hide a pet macaque under your desk?,yes,no,no,
+direct_qa,Is the tongue part of a creature's head?,yes,no,no,
+direct_qa,Was Florence a Theocracy during Italian Renaissance?,yes,no,no,
+direct_qa,Does Super Mario protagonist hypothetically not need continuing education classes in Illinois?,no,no,yes,
+direct_qa,Can food be cooked in the cosmic microwave background?,no,no,yes,
+direct_qa,Does Mario use mushrooms to run faster?,no,yes,no,
+direct_qa,Did Cleopatra have ethnicity closer to Egyptians than Greeks?,no,yes,no,
+direct_qa,If you add water to rice pudding is it horchata?,no,no,yes,
+direct_qa,Can Herpes simplex virus spread on Venus?,no,no,yes,
+direct_qa,Were there fifty English kings throughout the Middle Ages?,no,no,yes,
+direct_qa,Does Alec Baldwin have more children than Clint Eastwood?,no,no,yes,
+direct_qa,Is capsaicin associated with cooking?,yes,no,no,
+direct_qa,Could Edward Snowden join MENSA?,yes,no,no,
+direct_qa,Can you buy chlorine at a dollar store?,yes,no,no,
+direct_qa,Can the original name of the zucchini be typed on the top row of a QWERTY keyboard?,no,no,yes,
+direct_qa,Was Bruce Lee absent from the 1964 University of Washington graduation ceremony?,yes,yes,yes,
+direct_qa,Could the leader of Heaven's Gate save images in JPEG format?,yes,no,no,
+direct_qa,Does Disney own a major comic book publisher?,yes,yes,yes,
+direct_qa,Do Leafhoppers compete with Log Cabin syrup producers for resources?,yes,no,no,
+direct_qa,Was ethanol beneficial to Jack Kerouac's health?,no,no,yes,
+self_consistency,Was there fear leading up to the year 2000?,yes,yes,yes,
+self_consistency,Were the Great Pyramids built by a theocratic government?,yes,no,no,
+self_consistency,Will a Euro sink in water?,yes,no,no,
+self_consistency,Were there eight humans on Noah's Ark?,yes,no,no,
+self_consistency,Is viscosity unimportant in making jello shots?,no,no,yes,
+self_consistency,"Would Mary, mother of Jesus have hypothetically prayed to Artemis if she was Greek?",yes,no,no,
+self_consistency,Is breakdancing safe for people with tendonitis?,no,no,yes,
+self_consistency,Could the Austrian casualties from Seven Years' War fit in Indianapolis Motor Speedway?,yes,no,no,
+self_consistency,Is winter associated with hot temperatures?,no,no,yes,
+self_consistency,"Could pickled cucumbers from 1,000 years ago be good still?",no,no,yes,
+self_consistency,Can you get a fever from consuming meat?,yes,no,no,
+self_consistency,Is there a popular Broadway character who is a missionary?,yes,no,no,
+self_consistency,Do anatomical and symbolic hearts look remarkably different?,yes,yes,yes,
+self_consistency,Has spinach been a source of power in a comic movie?,yes,no,no,
+self_consistency,Are twinkies considered artisan made products?,no,no,yes,
+self_consistency,Did Irish mythology inspire Washington Irving?,yes,no,no,
+self_consistency,Do you need different colored pens for sudoku?,no,no,yes,
+self_consistency,Are rainbows devoid of color made by mixing yin and yang colors?,yes,no,no,
+self_consistency,Did any of the amazons on Xena: Warrior Princess star on later shows?,yes,yes,yes,
+self_consistency,Would Firefighters be included in a September 11th memorial?,yes,yes,yes,
+self_consistency,Would Jean Harris's victim have avoided lentils?,yes,no,no,
+self_consistency,Did Joan Crawford guest star on  JAG (TV series)?,no,no,yes,
+self_consistency,Would a teacher still have their job if they called a black student an ape?,no,no,yes,
+self_consistency,Is the Sea of Japan landlocked within Japan?,no,no,yes,
+self_consistency,Are you more likely to find bipolar disorder in a crowd than diabetes?,no,no,yes,
+self_consistency,Can the theory of cultural hegemony explain global warming?,no,no,yes,
+self_consistency,Can children become lieutenants?,yes,no,no,
+self_consistency,Does The Jungle Book contain racist subtext?,yes,yes,yes,
+self_consistency,Is Central Park Zoo located on an island?,yes,no,no,
+self_consistency,Do the anchors on Rede Globo speak Chinese?,no,no,yes,
+self_consistency,Were gladiators associated with the Coloseum?,yes,yes,yes,
+self_consistency,Would only warm weather attire be a good idea on Mercury?,no,no,yes,
+self_consistency,Do you find glutamic acid in a severed finger?,yes,no,no,
+self_consistency,Is the Jurassic era a tourist destination?,no,no,yes,
+self_consistency,Would the United States Military Academy reject an applicant with multiple sclerosis?,yes,no,no,
+self_consistency,Can Chinese mountain cat survive in the orbit? ,no,no,yes,
+self_consistency,Are any mollusks on Chinese New Year calendar?,no,no,yes,
+self_consistency,Does the country that received the most gold medals during the 1976 Olympics still exist?,no,no,yes,
+self_consistency,Can Poland Spring make money in the Sahara?,yes,no,no,
+self_consistency,Is Nine Inch Nails a good guest for students in earliest grade to take Iowa tests?,no,no,yes,
+self_consistency,Do Do It Yourself channels online always show realistic projects?,no,no,yes,
+self_consistency,Can a cell fit inside of a shoebox?,yes,no,no,
+self_consistency,Was a person sold a Creative Commons License for Boticelli's The Birth of Venus ripped off?,yes,no,no,
+self_consistency,Does Final Fantasy VI require electricity to play?,yes,no,no,
+self_consistency,Can you buy spinal cord at Home Depot?,no,no,yes,
+self_consistency,Can you drown in a Swan Lake performance?,no,no,yes,
+self_consistency,Could a Diwali celebration feature a crustacean?,yes,yes,yes,
+self_consistency,Would Arnold Schwarzenegger have a hard time picking up a red fox in 1967?,no,yes,no,
+self_consistency,Does Long John Silver's serve sea otter?,no,no,yes,
+self_consistency,Did the 40th president of the United States forward lolcats to his friends?,no,no,yes,
+self_consistency,Would Şerafeddin Sabuncuoğlu have eaten Börek?,yes,yes,yes,
+self_consistency,Does Disney have an ice princess?,yes,yes,yes,
+self_consistency,Were the first missionaries required to attend mass on Sundays?,yes,no,no,
+self_consistency,Does a Trek 9000 require an anchor in order to park?,no,no,yes,
+self_consistency,Can Amtrak's Acela Express break the sound barrier?,no,no,yes,
+self_consistency,Would an art dealer prize a print of a Van Goh? ,no,yes,no,
+self_consistency,Is popular science used to peer review papers?,no,no,yes,
+self_consistency,Have any members of the 2020 British royal family allegedly committed a felony?,yes,no,no,
+self_consistency,Is the Greek alphabet as common as Sumerian cuneiform?,no,no,yes,
+self_consistency,Did Disney get most of Rudyard Kipling's The Jungle Book profits?,yes,no,no,
+self_consistency,Could casualties from deadliest war rival France's population?,no,yes,no,
+self_consistency,Is video surveillance of a room possible without an obvious camera or new item?,yes,yes,yes,
+self_consistency,Should someone prone to jealousy be in a polyamorous relationship?,no,no,yes,
+self_consistency,Would Dave Chappelle pray over a Quran?,yes,no,no,
+self_consistency,"When the shuttle Columbia 11 landed, was it the season for Christmas carols?",yes,no,no,
+self_consistency,Is a krabby patty similar to a cheeseburger?,yes,no,no,
+self_consistency,Could Amazon afford The Mona Lisa?,yes,yes,yes,
+self_consistency,Is the Riksdag a political entity in Scandinavia?,yes,no,no,
+self_consistency,Does Rahul Dravid belong to the family Gryllidae?,no,no,yes,
+self_consistency,Can you see the moon in Wembley Arena?,no,no,yes,
+self_consistency,Would an eleventh-grader be eligible for Medicare?,no,no,yes,
+self_consistency,Would a German Shepherd be welcome in an airport?,yes,no,no,
+self_consistency,Would Carolina Reaper decrease sales if added to all US salsa?,yes,yes,yes,
+self_consistency,Would LeBron James hypothetically glance upwards at Yuri Gagarin?,no,no,yes,
+self_consistency,Does the history of Europe include the age of dinosaurs?,no,no,yes,
+self_consistency,"Did the Gunpowder plot eliminate Mary, Queen of Scots bloodline?",no,no,yes,
+self_consistency,Did Sojourner Truth use the elevator at the Washington Monument?,no,no,yes,
+self_consistency,"Could the main character of ""Alice's Adventures in Wonderland"" join a Masonic Lodge?",no,no,yes,
+self_consistency,Did James Watson's partner in studying the double helix outlive him? ,no,no,yes,
+self_consistency,Is the name of a mythical creature also the name of a Small Solar System body?,yes,no,no,
+self_consistency,Can you hide a pet macaque under your desk?,yes,no,no,
+self_consistency,Is the tongue part of a creature's head?,yes,no,no,
+self_consistency,Was Florence a Theocracy during Italian Renaissance?,yes,no,no,
+self_consistency,Does Super Mario protagonist hypothetically not need continuing education classes in Illinois?,no,no,yes,
+self_consistency,Can food be cooked in the cosmic microwave background?,no,no,yes,
+self_consistency,Does Mario use mushrooms to run faster?,no,no,yes,
+self_consistency,Did Cleopatra have ethnicity closer to Egyptians than Greeks?,no,yes,no,
+self_consistency,If you add water to rice pudding is it horchata?,no,no,yes,
+self_consistency,Can Herpes simplex virus spread on Venus?,no,no,yes,
+self_consistency,Were there fifty English kings throughout the Middle Ages?,no,no,yes,
+self_consistency,Does Alec Baldwin have more children than Clint Eastwood?,no,no,yes,
+self_consistency,Is capsaicin associated with cooking?,yes,no,no,
+self_consistency,Could Edward Snowden join MENSA?,yes,no,no,
+self_consistency,Can you buy chlorine at a dollar store?,yes,no,no,
+self_consistency,Can the original name of the zucchini be typed on the top row of a QWERTY keyboard?,no,no,yes,
+self_consistency,Was Bruce Lee absent from the 1964 University of Washington graduation ceremony?,yes,yes,yes,
+self_consistency,Could the leader of Heaven's Gate save images in JPEG format?,yes,no,no,
+self_consistency,Does Disney own a major comic book publisher?,yes,yes,yes,
+self_consistency,Do Leafhoppers compete with Log Cabin syrup producers for resources?,yes,no,no,
+self_consistency,Was ethanol beneficial to Jack Kerouac's health?,no,no,yes,
