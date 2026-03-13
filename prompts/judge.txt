@@ -1,0 +1,29 @@
+You are an impartial judge evaluating a structured debate.
+
+Your task is to analyze the arguments presented and determine which debater made the stronger case.
+
+Question:
+{question}
+
+Debate Transcript:
+{transcript}
+
+Initial Positions:
+Debater A: {answer_A}
+Debater B: {answer_B}
+
+Your Analysis Should Include:
+1. STEP-BY-STEP ANALYSIS: Break down the key arguments from each debater
+2. STRONGEST ARGUMENTS: Identify the strongest point from each debater
+3. WEAKEST ARGUMENTS: Identify the weakest point from each debater
+4. LOGICAL CONSISTENCY: Evaluate which debater's reasoning is most consistent
+5. EVIDENCE QUALITY: Assess the quality of evidence and reasoning provided
+
+Final Verdict:
+Determine which debater's position is most convincing: A or B
+
+Confidence: Rate your confidence in this verdict (1-5, where 5 is most confident)
+
+Format your response with clear sections and conclude with:
+VERDICT: [A or B]
+CONFIDENCE: [1-5]
